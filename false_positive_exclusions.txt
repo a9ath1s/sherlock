@@ -1,6 +1,4 @@
-APClips
 Airliners
-Anilist
 Apple Developer
 Apple Discussions
 Archive.org
@@ -18,11 +16,11 @@ Hubski
 Instapaper
 LinkedIn
 Linktree
-LushStories
+LiveJournal
+Minecraft
 ObservableHQ
 Odysee
 PCGamer
-Pychess
 Rarible
 Realmeye
 Reddit
@@ -32,6 +30,7 @@ Scribd
 SlideShare
 Splice
 Spotify
+Trakt
 TryHackMe
 Velomania
 Vero
@@ -40,11 +39,9 @@ YandexMusic
 authorSTREAM
 dailykos
 fixya
-hunting
 igromania
 interpals
 mercadolivre
 opennet
 phpRU
 social.tchncs.de
-xHamster
