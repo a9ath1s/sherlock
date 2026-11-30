@@ -16,7 +16,7 @@ Hubski
 Instapaper
 LinkedIn
 Linktree
-LiveJournal
+LushStories
 Minecraft
 ObservableHQ
 Odysee
@@ -39,6 +39,7 @@ YandexMusic
 authorSTREAM
 dailykos
 fixya
+hunting
 igromania
 interpals
 mercadolivre
