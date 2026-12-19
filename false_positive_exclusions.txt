@@ -4,7 +4,7 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-BoardGameGeek
+BabyRu
 Championat
 Chatujme.cz
 Codolio
@@ -16,11 +16,11 @@ GeeksforGeeks
 Hashnode
 Hubski
 Instapaper
+Kongregate
 LinkedIn
 Linktree
 LushStories
 Memrise
-Minecraft
 ObservableHQ
 Odysee
 PCGamer
@@ -32,10 +32,10 @@ RocketTube
 Scribd
 SlideShare
 Spotify
+Trakt
 TryHackMe
 Velomania
 Vero
-Wikipedia
 YandexMusic
 authorSTREAM
 dailykos
