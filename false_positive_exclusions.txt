@@ -10,14 +10,11 @@ Codolio
 Cracked Forum
 DeviantArt
 Discord.bio
-Eintracht Frankfurt Forum
 GaiaOnline
 GeeksforGeeks
-HackerRank
 Hashnode
 Hubski
 Instapaper
-Itch.io
 Kongregate
 LinkedIn
 Linktree
@@ -47,5 +44,4 @@ igromania
 interpals
 mercadolivre
 opennet
-phpRU
 social.tchncs.de
